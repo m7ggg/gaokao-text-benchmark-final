@@ -1,0 +1,1085 @@
+{
+ "model_id": "conc3-27b",
+ "model_version": "qwen3.5-27b",
+ "run_id": "conc48",
+ "split": "dev",
+ "config": {
+  "prompt_version": "mt5-blind-v1",
+  "decoding": "greedy",
+  "temperature": 0,
+  "max_tokens": 96,
+  "backend": "dashscope",
+  "api_model": "qwen3.5-27b",
+  "workers": 48
+ },
+ "summary": {
+  "expected": 120,
+  "attempted": 120,
+  "valid": 120,
+  "correct": 117,
+  "incorrect": 3,
+  "anomalies": 0,
+  "coverage": 1.0,
+  "anomaly_rate": 0.0,
+  "accuracy": 0.975,
+  "macro_by_type": 0.827635,
+  "by_type": {
+   "single_choice": {
+    "expected": 117,
+    "attempted": 117,
+    "valid": 117,
+    "correct": 115,
+    "incorrect": 2,
+    "anomalies": 0,
+    "accuracy": 0.982906
+   },
+   "multiple_choice": {
+    "expected": 1,
+    "attempted": 1,
+    "valid": 1,
+    "correct": 1,
+    "incorrect": 0,
+    "anomalies": 0,
+    "accuracy": 1.0
+   },
+   "fill_blank": {
+    "expected": 2,
+    "attempted": 2,
+    "valid": 2,
+    "correct": 1,
+    "incorrect": 1,
+    "anomalies": 0,
+    "accuracy": 0.5
+   }
+  },
+  "anomaly_by_reason": {},
+  "by_stage": {
+   "高中": {
+    "expected": 83,
+    "valid": 83,
+    "correct": 81,
+    "accuracy": 0.975904
+   },
+   "初中": {
+    "expected": 37,
+    "valid": 37,
+    "correct": 36,
+    "accuracy": 0.972973
+   }
+  },
+  "by_subject": {
+   "数学": {
+    "expected": 42,
+    "valid": 42,
+    "correct": 41,
+    "accuracy": 0.97619
+   },
+   "物理": {
+    "expected": 7,
+    "valid": 7,
+    "correct": 7,
+    "accuracy": 1.0
+   },
+   "历史": {
+    "expected": 24,
+    "valid": 24,
+    "correct": 23,
+    "accuracy": 0.958333
+   },
+   "生物": {
+    "expected": 20,
+    "valid": 20,
+    "correct": 19,
+    "accuracy": 0.95
+   },
+   "化学": {
+    "expected": 12,
+    "valid": 12,
+    "correct": 12,
+    "accuracy": 1.0
+   },
+   "英语": {
+    "expected": 9,
+    "valid": 9,
+    "correct": 9,
+    "accuracy": 1.0
+   },
+   "道德与法治": {
+    "expected": 5,
+    "valid": 5,
+    "correct": 5,
+    "accuracy": 1.0
+   },
+   "地理": {
+    "expected": 1,
+    "valid": 1,
+    "correct": 1,
+    "accuracy": 1.0
+   }
+  },
+  "note": "部分评测：前 120 题"
+ },
+ "predictions": [
+  {
+   "id": "t_83f412ffc3b17efb3b10cfc8",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_33dfc29a05f22d12ac435715",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_f1485c903206d802701cd3f9",
+   "prediction": [
+    "B",
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e414c2f7cd372ff4cdfd771c",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_767b9595acf67efde4395cdf",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ce1a0b6fb2dfe827f9c038a9",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5c5047640663e2a6242b1624",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e5fd291943e0f1de30d9d468",
+   "prediction": [
+    "A"
+   ],
+   "score": 0,
+   "loss_reason": "incorrect"
+  },
+  {
+   "id": "t_2438c67aba7da430167c69a0",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_bf92a367fbe0c7e05651f5fe",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9c415abe353552635eb82f37",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_4c4bd7f60dbc0e506e008c94",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7e89e267b9f59041f2309850",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_70907791028c9d356ba34d4b",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_173ec75ba572ad7a1d74b226",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_1f3b02af6c54513d3358ad75",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_58281ec79c5ff8e65899b268",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_40cad1a6e053d44d8eb2159c",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_0eac87d3458f22f6c62b7f94",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_855bdcfd56adac91409a2842",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_c8247a04718f215b854c0823",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ceca4ef4ba76af19a7e28833",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_2e44d83a332487084445c09a",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_fdfdf3a20f412b28d72d813d",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_a83dacbfa63f475af9bfef93",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_644084e66289b9e6122d5d1f",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_13465ca1bad21f9612a4fae0",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_1b102a711133c52107ebf498",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_8ef8a5247a040b7c14f7d6ff",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_503face8a2d46d355f647a67",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ed1c6e018e87ce206ea8a69f",
+   "prediction": [
+    "50°或90°"
+   ],
+   "score": 0,
+   "loss_reason": "incorrect"
+  },
+  {
+   "id": "t_94aa87da8c4dbd14102b15fa",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_61803ead4f7b80a100da8a8a",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_291270ac9335f72afba84832",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_0375f3abcafe375bf3ae0a94",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_3d1d2529d41660a622a05c04",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_46fa3a555afa66befe7139da",
+   "prediction": [
+    "18"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_d953d737cf4468ed79a67bf7",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9031ebd73def5ed6b34593a5",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9083d1fc7cb5280a4155bc87",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_d24200725277986fa883a770",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_476099abda385ee2c854abc7",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e50cdf257d13356babeb729e",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_440f4a7079cc9fdd90d287b9",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_cf53317f9dff01aeaf8e349a",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_229bcb6c2898d42638e1b9d7",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_2862a045676e6e88c36bb24b",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7b8fd8e68688d68844ffbcc6",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_191397d098345c26278b455d",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_45b2ab90e4187c0447e87e47",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7e41e1eacfdaac51ea3c015d",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_b54df1f8e676c6b712a5ebed",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ea13444694f31b9f72556f00",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5c621cb0ec7508811accd122",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_a183147ea3318ec2d41a9edd",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_fd8da92b65e8322a064f08fb",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e9acb2fe89437626344813fd",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_727500972750d70dab9f22b1",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_07f12941523b6d5b400d985d",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5eb3a8ea331df22b7f4431fc",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_cd8a575b3f58d9f256f525fb",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_f6c95a1652a07927e75c9bf7",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5b3e5aff688343ddafbde75b",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_b85f6bef43f0bc0a4aa800db",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7226c618ee1a4629f3a65941",
+   "prediction": [
+    "C"
+   ],
+   "score": 0,
+   "loss_reason": "incorrect"
+  },
+  {
+   "id": "t_2daa6188bcdc5b2b8e13eeb1",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_bb1ca3f44c84eeec0387095e",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5f797f0b098ec06adf8a1fa4",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_a87ff10b13a395df9664cd25",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e233782b5310ce57e377bc73",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_fb9a22cedfcb7207c32c48c6",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_071138001b62681c38365093",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_56071f65f7a8509db46e5936",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_395113438715cd286b9b9e65",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_6261110a0546dfe2fc618af4",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7a2bf921c73789e0807957aa",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_6277f33794edb476b4dd7bd1",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_d44dcd0e4c38e93de4ebd6b5",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_0d6ccd53aff3ac3d90d1c199",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_548833211689db86019c3591",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_f8bb71afdf9aa6afb2e4e233",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7b4783a115ae0587c764360a",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_f6edf3b778fa4a134d8f79f9",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7899111a89d2f00e3dbd3f77",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9fc2a56c81a4d3c879684bc5",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_8c755b4f27fd249499eb2156",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_b69382005c215ca0a2be5046",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_fab517e0d78a1eef53957f09",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_b7e05f37447951a5b5b151e1",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_2ec7b342b23c96f3c4cf7cea",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_90b89c01d13f0b0c0966d279",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e9c126a4ed42a66242e69002",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_25c247beb77acc18bf6bfd23",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_6388db1ef4d60d3ada5054c2",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_3e4f65ffd655837285caa3a4",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_4758ab23e90702d0cd2f1d1b",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_11800594e4a31274d26da513",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_0c5b4284ea6ac08b2205e652",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5a3faebeaf6aa5bba2c9b7eb",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_340ba178183b2529c4fe5810",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ddad7fc9a6d07e11dfdd221d",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_f318ed9fd7e4e41727c537a4",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7b0b8cb6d0279b4859b12368",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_600af766df8d18ebd376cece",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_350a5a283cea97ac7329eaca",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_6a5d5dd898aa70d8dff92e3d",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_c52078e1e5f11c3274ec71b1",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_24acc4dd8135dfdc659676d7",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_3b7d57f4d070eac63b2130a3",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7643f07578ec73f5bea779c3",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_c06ee851195b824025503362",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_d1b84ddb0c2fc957580ad95c",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9c80e6f8a4d689f509b80725",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_8c79bf7e7b2d05c3cb2025f5",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_933a507061f504343db01174",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7408c8630807e62531637b38",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e3d2a55a7354606ffc979433",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_8bfad277afc52112b95c7e8d",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_b4412a840d261ea6df855c4a",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ebfa70804f752c795c55fffe",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  }
+ ]
+}

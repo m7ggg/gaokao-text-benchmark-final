@@ -1,0 +1,13 @@
+# 大文件与本地环境不入库
+models/
+.venv/
+__pycache__/
+*.pyc
+
+# 原始数据与超大数据（按课程要求单独交付，不放 Git）
+data/
+predictions/raw_*.jsonl
+
+# 日志与临时文件
+logs_*.log
+*.tmp

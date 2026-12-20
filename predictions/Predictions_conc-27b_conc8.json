@@ -1,0 +1,439 @@
+{
+ "model_id": "conc-27b",
+ "model_version": "qwen3.5-27b",
+ "run_id": "conc8",
+ "split": "dev",
+ "config": {
+  "prompt_version": "mt5-blind-v1",
+  "decoding": "greedy",
+  "temperature": 0,
+  "max_tokens": 96,
+  "backend": "dashscope",
+  "api_model": "qwen3.5-27b",
+  "workers": 8
+ },
+ "summary": {
+  "expected": 40,
+  "attempted": 40,
+  "valid": 40,
+  "correct": 38,
+  "incorrect": 2,
+  "anomalies": 0,
+  "coverage": 1.0,
+  "anomaly_rate": 0.0,
+  "accuracy": 0.95,
+  "macro_by_type": 0.824324,
+  "by_type": {
+   "single_choice": {
+    "expected": 37,
+    "attempted": 37,
+    "valid": 37,
+    "correct": 36,
+    "incorrect": 1,
+    "anomalies": 0,
+    "accuracy": 0.972973
+   },
+   "multiple_choice": {
+    "expected": 1,
+    "attempted": 1,
+    "valid": 1,
+    "correct": 1,
+    "incorrect": 0,
+    "anomalies": 0,
+    "accuracy": 1.0
+   },
+   "fill_blank": {
+    "expected": 2,
+    "attempted": 2,
+    "valid": 2,
+    "correct": 1,
+    "incorrect": 1,
+    "anomalies": 0,
+    "accuracy": 0.5
+   }
+  },
+  "anomaly_by_reason": {},
+  "by_stage": {
+   "高中": {
+    "expected": 30,
+    "valid": 30,
+    "correct": 29,
+    "accuracy": 0.966667
+   },
+   "初中": {
+    "expected": 10,
+    "valid": 10,
+    "correct": 9,
+    "accuracy": 0.9
+   }
+  },
+  "by_subject": {
+   "数学": {
+    "expected": 14,
+    "valid": 14,
+    "correct": 13,
+    "accuracy": 0.928571
+   },
+   "物理": {
+    "expected": 2,
+    "valid": 2,
+    "correct": 2,
+    "accuracy": 1.0
+   },
+   "历史": {
+    "expected": 10,
+    "valid": 10,
+    "correct": 9,
+    "accuracy": 0.9
+   },
+   "生物": {
+    "expected": 6,
+    "valid": 6,
+    "correct": 6,
+    "accuracy": 1.0
+   },
+   "化学": {
+    "expected": 4,
+    "valid": 4,
+    "correct": 4,
+    "accuracy": 1.0
+   },
+   "英语": {
+    "expected": 3,
+    "valid": 3,
+    "correct": 3,
+    "accuracy": 1.0
+   },
+   "道德与法治": {
+    "expected": 1,
+    "valid": 1,
+    "correct": 1,
+    "accuracy": 1.0
+   }
+  },
+  "note": "部分评测：前 40 题"
+ },
+ "predictions": [
+  {
+   "id": "t_83f412ffc3b17efb3b10cfc8",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_33dfc29a05f22d12ac435715",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_f1485c903206d802701cd3f9",
+   "prediction": [
+    "B",
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e414c2f7cd372ff4cdfd771c",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_767b9595acf67efde4395cdf",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ce1a0b6fb2dfe827f9c038a9",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_5c5047640663e2a6242b1624",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_e5fd291943e0f1de30d9d468",
+   "prediction": [
+    "A"
+   ],
+   "score": 0,
+   "loss_reason": "incorrect"
+  },
+  {
+   "id": "t_2438c67aba7da430167c69a0",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_bf92a367fbe0c7e05651f5fe",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9c415abe353552635eb82f37",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_4c4bd7f60dbc0e506e008c94",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_7e89e267b9f59041f2309850",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_70907791028c9d356ba34d4b",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_173ec75ba572ad7a1d74b226",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_1f3b02af6c54513d3358ad75",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_58281ec79c5ff8e65899b268",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_40cad1a6e053d44d8eb2159c",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_0eac87d3458f22f6c62b7f94",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_855bdcfd56adac91409a2842",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_c8247a04718f215b854c0823",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ceca4ef4ba76af19a7e28833",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_2e44d83a332487084445c09a",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_fdfdf3a20f412b28d72d813d",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_a83dacbfa63f475af9bfef93",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_644084e66289b9e6122d5d1f",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_13465ca1bad21f9612a4fae0",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_1b102a711133c52107ebf498",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_8ef8a5247a040b7c14f7d6ff",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_503face8a2d46d355f647a67",
+   "prediction": [
+    "A"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_ed1c6e018e87ce206ea8a69f",
+   "prediction": [
+    "50°或90°"
+   ],
+   "score": 0,
+   "loss_reason": "incorrect"
+  },
+  {
+   "id": "t_94aa87da8c4dbd14102b15fa",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_61803ead4f7b80a100da8a8a",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_291270ac9335f72afba84832",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_0375f3abcafe375bf3ae0a94",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_3d1d2529d41660a622a05c04",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_46fa3a555afa66befe7139da",
+   "prediction": [
+    "18"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_d953d737cf4468ed79a67bf7",
+   "prediction": [
+    "B"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9031ebd73def5ed6b34593a5",
+   "prediction": [
+    "D"
+   ],
+   "score": 1,
+   "loss_reason": null
+  },
+  {
+   "id": "t_9083d1fc7cb5280a4155bc87",
+   "prediction": [
+    "C"
+   ],
+   "score": 1,
+   "loss_reason": null
+  }
+ ]
+}
