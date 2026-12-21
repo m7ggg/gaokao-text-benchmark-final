@@ -1,19 +1,117 @@
 Git 提交记录（按人员）
 仓库：https://github.com/m7ggg/gaokao-text-benchmark-final
-导出时间：2026-12-21 13:35
+导出时间：2026-12-21 13:50
 
-commit be4f85c
-作者: 罗勋 <z81674971@qq.com>
+commit f6ff279
+作者: Final Project Team <m7ggg@users.noreply.github.com>
+日期: 2026-12-20 23:36
+主题: chore: 初始化期末项目仓库（评测框架与模板）
+
+A	.gitignore
+A	eval/assemble.py
+A	eval/run_eval.py
+A	eval/run_local.py
+A	eval/scoring.py
+A	predictions/Predictions_conc-27b_conc8.json
+A	predictions/Predictions_conc2-27b_conc24.json
+A	predictions/Predictions_conc3-27b_conc48.json
+A	predictions/Predictions_deepseek-chat_run-01.json
+A	predictions/Predictions_qwen3.5-27b_run-01.json
+A	predictions/Predictions_smoke-27b_smoke.json
+A	push_to_github.py
+A	report_template.docx
+A	需要你填写的信息表.docx
+A	需要你填写的信息表.md
+
+commit 9bd5ba7
+作者: 张明奇 <1227326502@qq.com>
 日期: 2026-12-21 13:01
-主题: docs(git): 导出按人员提交记录清单
+主题: feat(dataset): 新增高考数学选填题数据集（2,999 题）与溯源证据
 
+M	.gitignore
+A	README.md
+A	data_build/check_math_dataset.py
+A	data_build/check_result.json
+A	dataset/README.md
+A	dataset/questions.simple.json
+A	dataset/修改清单.csv
+A	dataset/待补官方答案清单.csv
+A	dataset/数据集说明.md
+A	dataset/证据/官方答案链接清单.csv
+A	dataset/证据/答案页/GKS-00003.png
+A	dataset/证据/答案页/GKS-00005.png
+A	dataset/证据/答案页/GKS-00007.png
+A	dataset/证据/答案页/GKS-00016.png
+A	dataset/证据/答案页/GKS-00018.png
+A	dataset/证据/答案页/GKS-00021.png
+A	dataset/证据/答案页/GKS-00023.png
+A	dataset/证据/答案页/GKS-00024.png
+A	dataset/证据/答案页/GKS-00025.png
+A	dataset/证据/答案页/GKS-00028.png
+A	dataset/证据/答案页/GKS-00029.png
+A	dataset/证据/答案页/GKS-00034.png
+A	dataset/证据/答案页/GKS-00040.png
+A	dataset/证据/答案页/GKS-00043.png
+A	dataset/证据/答案页/GKS-00046.png
+A	dataset/证据/答案页/GKS-00050.png
+A	dataset/证据/答案页/GKS-00055.png
+A	dataset/证据/答案页/GKS-00059.png
+A	dataset/证据/答案页/GKS-00063.png
+A	dataset/证据/答案页/GKS-00072.png
+A	dataset/证据/答案页/GKS-00076.png
+A	dataset/证据/答案页/GKS-00081.png
+A	dataset/证据/答案页/GKS-00084.png
+A	dataset/证据/答案页/GKS-00088.png
+A	dataset/证据/答案页/GKS-00097.png
+A	dataset/证据/答案页/GKS-00099.png
+A	dataset/证据/答案页/GKS-00100.png
+A	dataset/证据/答案页/GKS-00108.png
+A	dataset/证据/答案页/GKS-00109.png
+A	dataset/证据/答案页/GKS-00118.png
+A	dataset/证据/答案页/GKS-00129.png
+A	dataset/证据/答案页/GKS-00135.png
+A	dataset/证据/答案页截图索引.csv
+A	dataset/证据/题干核对记录.csv
+A	dataset/题号对应表.csv
+A	dataset/题干核对记录.csv
 
-A	docs/git提交记录.txt
-commit f40f752
+commit 35d9e58
+作者: 蒋欣冉 <568093420@qq.com>
+日期: 2026-12-21 13:01
+主题: feat(scoring): 新增填空评分键质量扫描与可疑模式识别
+
+A	analysis/key_quality.py
+A	results/fill_key_quality.csv
+
+commit 7e94237
+作者: 白浩 <3111634792@qq.com>
+日期: 2026-12-21 13:01
+主题: feat(eval): 关闭思考模式统一口径，完善断点续跑与本地推理
+
+A	eval/retry_failed.py
+M	eval/run_eval.py
+M	eval/run_local.py
+
+commit 244e7ec
+作者: 马鲲鹏 <2366057448@qq.com>
+日期: 2026-12-21 13:01
+主题: feat(analysis): 分题型/学段/学科统计与图表生成
+
+A	analysis/analyze.py
+A	results/figures/fig0_roadmap.png
+A	results/figures/fig1_macro_by_model.png
+A	results/figures/fig2_by_type.png
+A	results/figures/fig4_by_subject.png
+A	results/figures/fig5_loss_reasons.png
+A	results/loss_reasons.csv
+A	results/model_summary.csv
+A	results/stage_subject.csv
+A	results/type_detail.csv
+
+commit 8f8b0f5
 作者: 罗勋 <z81674971@qq.com>
 日期: 2026-12-21 13:01
 主题: docs(final): 交付五个模型评分数据、期末报告、汇报PPT与演讲稿
-
 
 A	docs/汇报PPT/DESIGN.md
 A	docs/汇报PPT/assets/fig_bytype.png
@@ -50,71 +148,50 @@ A	report/speech.html
 A	report/template_latest.docx
 A	report/人工智能实训期末报告（大作业）-已填写.docx
 A	report/期末汇报演讲稿.docx
-commit a5a0262
-作者: 马鲲鹏 <2366057448@qq.com>
+
+commit 745cc30
+作者: 罗勋 <z81674971@qq.com>
 日期: 2026-12-21 13:01
-主题: feat(analysis): 分题型/学段/学科统计与图表生成
+主题: docs(git): 导出按人员提交记录清单
 
+A	docs/git提交记录.txt
 
-A	analysis/analyze.py
-A	results/figures/fig0_roadmap.png
-A	results/figures/fig1_macro_by_model.png
-A	results/figures/fig2_by_type.png
-A	results/figures/fig4_by_subject.png
-A	results/figures/fig5_loss_reasons.png
-A	results/loss_reasons.csv
-A	results/model_summary.csv
-A	results/stage_subject.csv
-A	results/type_detail.csv
-commit 4900a9e
-作者: 白浩 <3111634792@qq.com>
+commit 67b3db0
+作者: 罗勋 <z81674971@qq.com>
 日期: 2026-12-21 13:01
-主题: feat(eval): 关闭思考模式统一口径，完善断点续跑与本地推理
+主题: docs(git): 修正提交记录中的中文路径显示
 
+M	docs/git提交记录.txt
 
-A	eval/retry_failed.py
-M	eval/run_eval.py
-M	eval/run_local.py
-commit 4648f70
-作者: 蒋欣冉 <568093420@qq.com>
-日期: 2026-12-21 13:01
-主题: feat(scoring): 新增填空评分键质量扫描与可疑模式识别
-
-
-A	analysis/key_quality.py
-A	results/fill_key_quality.csv
-commit 1acdcca
-作者: 张明奇 <1227326502@qq.com>
-日期: 2026-12-21 13:01
-主题: feat(dataset): 新增高中语文选填题数据集（2,183 题）与质检脚本
-
+commit 85481e0
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-21 13:31
+主题: docs: 统一更正成员姓名为蒋欣冉并同步交付记录
 
 M	.gitignore
-A	README.md
-A	data_build/check_result.json
-A	data_build/check_yuwen_dataset.py
-A	dataset/README.md
-A	dataset/questions.simple.json
-A	dataset/修改清单.csv
-A	dataset/题号对应表.csv
-commit f6ff279
-作者: Final Project Team <m7ggg@users.noreply.github.com>
-日期: 2026-12-20 23:36
-主题: chore: 初始化期末项目仓库（评测框架与模板）
+M	docs/git提交记录.txt
+M	docs/汇报PPT/DESIGN.md
+M	docs/汇报PPT/slides/01.slide
+M	docs/汇报PPT/汇报PPT.pptx
+M	report/build_report.py
+M	report/content.py
+M	report/speech.html
+M	report/人工智能实训期末报告（大作业）-已填写.docx
+M	report/期末汇报演讲稿.docx
 
+commit b08659d
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-21 13:43
+主题: docs: 期末数据集统一为高考数学选填题（2,999 题），同步报告、PPT与讲稿
 
-A	.gitignore
-A	eval/assemble.py
-A	eval/run_eval.py
-A	eval/run_local.py
-A	eval/scoring.py
-A	predictions/Predictions_conc-27b_conc8.json
-A	predictions/Predictions_conc2-27b_conc24.json
-A	predictions/Predictions_conc3-27b_conc48.json
-A	predictions/Predictions_deepseek-chat_run-01.json
-A	predictions/Predictions_qwen3.5-27b_run-01.json
-A	predictions/Predictions_smoke-27b_smoke.json
-A	push_to_github.py
-A	report_template.docx
-A	需要你填写的信息表.docx
-A	需要你填写的信息表.md
+M	docs/汇报PPT/slides/02.slide
+M	docs/汇报PPT/slides/04.slide
+M	docs/汇报PPT/汇报PPT.pptx
+M	report/build_report.py
+M	report/content.py
+M	report/content_tail.py
+M	report/make_fig0.py
+M	report/speech.html
+M	report/人工智能实训期末报告（大作业）-已填写.docx
+M	report/期末汇报演讲稿.docx
+M	results/figures/fig0_roadmap.png
