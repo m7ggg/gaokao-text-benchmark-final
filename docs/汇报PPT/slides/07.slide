@@ -24,7 +24,7 @@
                         </Box>
                         <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0E3F8C' }}>CPU 上吞吐偏低：算子回退</Text>
                     </Box>
-                    <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.4 }}>线性注意力在 CPU 回退，固定 batch=8、30 线程、float32 后约 0.03 题/秒，全量需 3–4 天。</Text>
+                    <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.4 }}>线性注意力在 CPU 回退，固定 batch=8、30 线程、float32 后约 0.16 题/秒；全量 9,996 题跑了约 17 小时（多次断点续跑）。</Text>
                 </Box>
                 <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', display: 'flex', flexDirection: 'column', gap: 4 }}>
                     <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 10 }}>
@@ -48,7 +48,7 @@
                         <Text style={{ fontSize: 15, color: '#4A5568' }}>0.8B 权重体积</Text>
                     </Box>
                     <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>
-                        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>0.03</Text>
+                        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>0.16</Text>
                         <Text style={{ fontSize: 15, color: '#4A5568' }}>题/秒 · 本机 CPU 实测</Text>
                     </Box>
                 </Box>

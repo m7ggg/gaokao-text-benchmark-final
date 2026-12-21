@@ -1,4 +1,10 @@
 ﻿模型,loss_reason,题数
+Qwen3.5-0.8B,incorrect,4795
+Qwen3.5-0.8B,invalid_format,409
+Qwen3.5-0.8B,missing_and_extra_options,65
+Qwen3.5-0.8B,extra_options,31
+Qwen3.5-0.8B,parse_error,24
+Qwen3.5-0.8B,missing_options,15
 Qwen3.5-27B,incorrect,1254
 Qwen3.5-27B,missing_and_extra_options,41
 Qwen3.5-27B,missing_options,27

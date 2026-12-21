@@ -10,7 +10,7 @@
             <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20 }}>
                 <Box style={{ width: 620, display: 'flex', flexDirection: 'column', gap: 8 }}>
                     <Image src="assets/fig_subject.png" style={{ width: 620, height: 276, objectFit: 'contain', borderRadius: 8 }} />
-                    <Text style={{ fontSize: 15, color: '#6B7280' }}>图 3　分学科准确率对比（%），按各模型在 8 个学科上的结果</Text>
+                    <Text style={{ fontSize: 15, color: '#6B7280' }}>图 3　分学科准确率对比（%）：Qwen-Max 与 DeepSeek-Chat</Text>
                     <Box style={{ flex: 1 }} />
                     <Box style={{ display: 'flex', flexDirection: 'row', gap: 12 }}>
                         <Box style={{ flex: 1, background: '#F9ECEE', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>

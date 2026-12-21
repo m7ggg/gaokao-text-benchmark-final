@@ -179,7 +179,7 @@ def main():
     if base:
         subj_order = sorted(runs[base[-1]]['summary']['by_subject'].keys(),
                             key=lambda k: runs[base[-1]]['summary']['by_subject'][k]['expected'], reverse=True)
-        fig, ax = plt.subplots(figsize=(9, 4.0), dpi=200)
+        fig, ax = plt.subplots(figsize=(9.6, 4.0), dpi=200)
         n2 = len(subj_order); w = 0.8 / max(len(base), 1)
         for i, m in enumerate(base):
             vs = [(runs[m]['summary']['by_subject'][k]['accuracy'] or 0) * 100 for k in subj_order]
@@ -190,7 +190,7 @@ def main():
         ax.set_xticks(np.arange(n2)); ax.set_xticklabels(subj_order, fontsize=9)
         ax.set_ylim(0, 108); ax.set_ylabel('准确率（%）')
         ax.set_title('分学科准确率对比', fontsize=12)
-        ax.legend(frameon=False, fontsize=9, loc='lower right')
+        ax.legend(frameon=False, fontsize=9, loc='upper left', bbox_to_anchor=(1.0, 1.0))
         ax.spines[['top', 'right']].set_visible(False)
         plt.tight_layout(); plt.savefig(os.path.join(FIG, 'fig4_by_subject.png')); plt.close()
 
@@ -209,7 +209,7 @@ def main():
             continue
         ax.bar(xs, vs, bottom=bot, label=lb, color=c, width=0.55)
         for j, v in enumerate(vs):
-            if v > 0:
+            if v >= 10:
                 ax.text(j, bot[j] + v / 2, str(v), ha='center', va='center', fontsize=8, color='white')
         bot += np.array(vs)
     ax.set_ylabel('题数'); ax.set_title('失分原因与异常类型分布', fontsize=12)

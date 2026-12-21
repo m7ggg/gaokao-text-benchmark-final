@@ -29,9 +29,10 @@
                             ['Qwen3.5-27B', '88.35', '42.86', '47.33', '59.51', '开源权重'],
                             ['Qwen-Max', '84.87', '25.17', '44.06', '51.37', '旗舰 API'],
                             ['DeepSeek-Chat', '90.88', '46.26', '50.76', '62.63', '商用 API'],
+                            ['Qwen3.5-0.8B', '50.10', '13.28', '15.54', '26.31', '本地 CPU'],
                         ]}
                     />
-                    <Text style={{ fontSize: 15, color: '#6B7280' }}>注：Qwen3.5-0.8B 本地部署版仍在跑全量（CPU 推理），暂未进入对比；表中为 5 个完整轮次。</Text>
+                    <Text style={{ fontSize: 15, color: '#6B7280' }}>注：Qwen3.5-0.8B 为本地 CPU fp32 全量（覆盖率 95.67%，433 道异常不判分）；其余 5 个为云端 API 完整轮次。</Text>
                     <Box style={{ flex: 1 }} />
                     <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 18 }}>
                         <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0E3F8C' }}>成本锚点</Text>
@@ -45,7 +46,7 @@
                     </Box>
                     <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 18px', display: 'flex', flexDirection: 'column', gap: 4 }}>
                         <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>多选是最敏感的刻度</Text>
-                        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45 }}>Flash→Plus→27B 多选 33.33→40.14→42.86%；Max 反而 25.17%，漏选失分 68 题、全表最高。</Text>
+                        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45 }}>Flash→Plus→27B 多选 33.33→40.14→42.86%；旗舰 Max 反而只有 25.17%，本地 0.8B 更低至 13.28%。</Text>
                     </Box>
                     <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 18px', display: 'flex', flexDirection: 'column', gap: 4 }}>
                         <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>“档位更高=更强”不成立</Text>

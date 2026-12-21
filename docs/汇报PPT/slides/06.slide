@@ -20,7 +20,7 @@
                 </Box>
                 <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', gap: 6 }}>
                     <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>本地部署</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>run_local.py 用 transformers 批量推理：左填充、批大小 8，0.8B 在本机 CPU 上约 0.03 题/秒，作部署验证。</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>run_local.py 批量推理（左填充、batch=8）：0.8B 在本机 CPU 用约 17 小时跑完全量，覆盖率 95.67%。</Text>
                 </Box>
             </Box>
         </Box>

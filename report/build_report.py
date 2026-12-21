@@ -239,6 +239,14 @@ def add_table(doc, spec):
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             r = p.add_run('' if v is None else str(v))
             set_run_font(r, size=fs)
+    # 行内不跨页断开；表头行在跨页时自动重复
+    for idx, row in enumerate(t.rows):
+        trPr = row._tr.get_or_add_trPr()
+        cs = OxmlElement('w:cantSplit')
+        trPr.append(cs)
+        if idx == 0:
+            th = OxmlElement('w:tblHeader')
+            trPr.append(th)
     if spec.get('widths'):
         for row in t.rows:
             for j, w in enumerate(spec['widths']):
