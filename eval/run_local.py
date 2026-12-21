@@ -62,6 +62,9 @@ def main():
 
     dtype = torch.float32 if args.dtype == 'float32' else torch.bfloat16
     tok = AutoTokenizer.from_pretrained(args.model_path, trust_remote_code=True)
+    tok.padding_side = 'left'
+    if tok.pad_token_id is None:
+        tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(args.model_path, dtype=dtype, trust_remote_code=True)
     model.eval()
     print(f'[local] loaded {args.model_path} dtype={args.dtype} threads={args.threads}', flush=True)

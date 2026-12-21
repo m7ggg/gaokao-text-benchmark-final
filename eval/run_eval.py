@@ -40,14 +40,19 @@ def load_key(backend):
     return os.environ.get('MODEL_API_KEY', '')
 
 
-def call_api(base, key, model, prompt, max_tokens=96, timeout=90):
-    body = json.dumps({
+def call_api(base, key, model, prompt, max_tokens=96, timeout=90, enable_thinking=False):
+    payload = {
         'model': model,
         'messages': [{'role': 'user', 'content': prompt}],
         'temperature': 0,
         'max_tokens': max_tokens,
         'stream': False,
-    }).encode('utf-8')
+    }
+    if enable_thinking is False:
+        # Qwen3.5 系列思考模式会先输出大段推理，与「只输出 JSON」的盲测口径不一致；
+        # DashScope 兼容模式通过 enable_thinking=false 关闭（不支持的模型会忽略该字段）。
+        payload['enable_thinking'] = False
+    body = json.dumps(payload).encode('utf-8')
     req = urllib.request.Request(base.rstrip('/') + '/chat/completions', data=body,
                                  headers={'Authorization': 'Bearer ' + key,
                                           'Content-Type': 'application/json'})
@@ -70,6 +75,7 @@ def main():
     ap.add_argument('--max-tokens', type=int, default=96)
     ap.add_argument('--prompt-version', default='mt5-blind-v1')
     ap.add_argument('--decoding', default='greedy')
+    ap.add_argument('--thinking', action='store_true', help='开启思考模式（默认关闭，统一按非思考模式评测）')
     args = ap.parse_args()
 
     api_model = args.api_model or args.model
@@ -93,7 +99,13 @@ def main():
             except Exception:
                 pass
     # 只有成功作答（error 为空且有原始输出）才视为已完成；失败/异常的题下次运行会自动重试
-    todo = [q for q in ids if q not in done or done[q].get('error') or not done[q].get('raw')]
+    # 只有平台侧失败/无输出的题需要重跑；invalid_format 是模型本身输出了不合规内容，重跑结果不会变，不再重复请求
+    def _need_retry(r):
+        e = r.get('error')
+        if e is None:
+            return not r.get('raw')
+        return e != 'invalid_format'
+    todo = [q for q in ids if q not in done or _need_retry(done[q])]
     print(f'[eval] {args.model}/{args.run} split={args.split} 总 {len(ids)} 已完成 {len(done)} 待跑 {len(todo)}', flush=True)
 
     lock = threading.Lock()
@@ -105,7 +117,8 @@ def main():
         raw, err = None, None
         for attempt in range(4):
             try:
-                raw = call_api(base, key, api_model, prompt, args.max_tokens)
+                raw = call_api(base, key, api_model, prompt, args.max_tokens,
+                               enable_thinking=args.thinking)
                 err = None
                 break
             except urllib.error.HTTPError as e:
@@ -172,6 +185,7 @@ def main():
             'backend': args.backend,
             'api_model': api_model,
             'workers': args.workers,
+            'enable_thinking': bool(args.thinking),
         },
         'summary': summary,
         'predictions': predictions,
