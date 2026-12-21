@@ -18,7 +18,7 @@
                 <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1E4FA8', width: 72 }}>02</Text>
                 <Box style={{ display: 'flex', flexDirection: 'column', gap: 4, flex: 1 }}>
                     <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>数据集构建与评测方案</Text>
-                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.4 }}>高中语文选填题 2,183 题；统一盲测提示词、判分规则与异常口径</Text>
+                    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.4 }}>高考数学选填题 2,999 题；统一盲测提示词、判分规则与异常口径</Text>
                 </Box>
             </Box>
             <Box style={{ display: 'flex', flexDirection: 'row', gap: 24, alignItems: 'center', paddingBottom: 12, borderBottom: '1px solid #E5E7EB' }}>
