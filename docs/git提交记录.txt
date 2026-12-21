@@ -2,34 +2,41 @@ Git 提交记录（按人员）
 仓库：https://github.com/m7ggg/gaokao-text-benchmark-final
 导出时间：2026-12-21 13:01
 
+commit 094cde9
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-21 13:01
+主题: docs(git): 导出按人员提交记录清单
+
+
+A	docs/git提交记录.txt
 commit 21a9b74
 作者: 罗勋 <z81674971@qq.com>
 日期: 2026-12-21 13:01
 主题: docs(final): 交付五个模型评分数据、期末报告、汇报PPT与演讲稿
 
 
-A	"docs/\346\261\207\346\212\245PPT/DESIGN.md"
-A	"docs/\346\261\207\346\212\245PPT/assets/fig_bytype.png"
-A	"docs/\346\261\207\346\212\245PPT/assets/fig_loss.png"
-A	"docs/\346\261\207\346\212\245PPT/assets/fig_macro.png"
-A	"docs/\346\261\207\346\212\245PPT/assets/fig_pipeline.png"
-A	"docs/\346\261\207\346\212\245PPT/assets/fig_roadmap.png"
-A	"docs/\346\261\207\346\212\245PPT/assets/fig_subject.png"
-A	"docs/\346\261\207\346\212\245PPT/slides/01.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/02.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/03.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/04.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/05.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/06.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/07.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/08.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/09.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/10.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/11.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/12.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/13.slide"
-A	"docs/\346\261\207\346\212\245PPT/slides/14.slide"
-A	"docs/\346\261\207\346\212\245PPT/\346\261\207\346\212\245PPT.pptx"
+A	docs/汇报PPT/DESIGN.md
+A	docs/汇报PPT/assets/fig_bytype.png
+A	docs/汇报PPT/assets/fig_loss.png
+A	docs/汇报PPT/assets/fig_macro.png
+A	docs/汇报PPT/assets/fig_pipeline.png
+A	docs/汇报PPT/assets/fig_roadmap.png
+A	docs/汇报PPT/assets/fig_subject.png
+A	docs/汇报PPT/slides/01.slide
+A	docs/汇报PPT/slides/02.slide
+A	docs/汇报PPT/slides/03.slide
+A	docs/汇报PPT/slides/04.slide
+A	docs/汇报PPT/slides/05.slide
+A	docs/汇报PPT/slides/06.slide
+A	docs/汇报PPT/slides/07.slide
+A	docs/汇报PPT/slides/08.slide
+A	docs/汇报PPT/slides/09.slide
+A	docs/汇报PPT/slides/10.slide
+A	docs/汇报PPT/slides/11.slide
+A	docs/汇报PPT/slides/12.slide
+A	docs/汇报PPT/slides/13.slide
+A	docs/汇报PPT/slides/14.slide
+A	docs/汇报PPT/汇报PPT.pptx
 A	predictions/Predictions_qwen-max_run-01.json
 A	predictions/Predictions_qwen-plus_run-01.json
 M	predictions/Predictions_qwen3.5-27b_run-01.json
@@ -41,8 +48,8 @@ A	report/make_fig0.py
 A	report/make_ppt_flow.py
 A	report/speech.html
 A	report/template_latest.docx
-A	"report/\344\272\272\345\267\245\346\231\272\350\203\275\345\256\236\350\256\255\346\234\237\346\234\253\346\212\245\345\221\212\357\274\210\345\244\247\344\275\234\344\270\232\357\274\211-\345\267\262\345\241\253\345\206\231.docx"
-A	"report/\346\234\237\346\234\253\346\261\207\346\212\245\346\274\224\350\256\262\347\250\277.docx"
+A	report/人工智能实训期末报告（大作业）-已填写.docx
+A	report/期末汇报演讲稿.docx
 commit 52bd3b1
 作者: 马鲲鹏 <2366057448@qq.com>
 日期: 2026-12-21 13:01
@@ -88,8 +95,8 @@ A	data_build/check_result.json
 A	data_build/check_yuwen_dataset.py
 A	dataset/README.md
 A	dataset/questions.simple.json
-A	"dataset/\344\277\256\346\224\271\346\270\205\345\215\225.csv"
-A	"dataset/\351\242\230\345\217\267\345\257\271\345\272\224\350\241\250.csv"
+A	dataset/修改清单.csv
+A	dataset/题号对应表.csv
 commit f6ff279
 作者: Final Project Team <m7ggg@users.noreply.github.com>
 日期: 2026-12-20 23:36
@@ -109,5 +116,5 @@ A	predictions/Predictions_qwen3.5-27b_run-01.json
 A	predictions/Predictions_smoke-27b_smoke.json
 A	push_to_github.py
 A	report_template.docx
-A	"\351\234\200\350\246\201\344\275\240\345\241\253\345\206\231\347\232\204\344\277\241\346\201\257\350\241\250.docx"
-A	"\351\234\200\350\246\201\344\275\240\345\241\253\345\206\231\347\232\204\344\277\241\346\201\257\350\241\250.md"
+A	需要你填写的信息表.docx
+A	需要你填写的信息表.md
