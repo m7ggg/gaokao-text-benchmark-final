@@ -1,6 +1,6 @@
 Git 提交记录（按人员）
 仓库：https://github.com/m7ggg/gaokao-text-benchmark-final
-导出时间：2026-12-21 13:50
+导出时间：2026-12-21 16:56
 
 commit f6ff279
 作者: Final Project Team <m7ggg@users.noreply.github.com>
@@ -195,3 +195,47 @@ M	report/speech.html
 M	report/人工智能实训期末报告（大作业）-已填写.docx
 M	report/期末汇报演讲稿.docx
 M	results/figures/fig0_roadmap.png
+
+commit 5d1e7f3
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-21 13:45
+主题: docs(git): 重写数据集提交后同步更新按人员提交记录
+
+M	docs/git提交记录.txt
+
+commit 7021f0b
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-21 16:56
+主题: docs: 补入 Qwen3.5-0.8B 全量评测结果，更新为六模型口径（报告、PPT、讲稿与图表）
+
+M	README.md
+M	analysis/analyze.py
+M	docs/汇报PPT/assets/fig_bytype.png
+M	docs/汇报PPT/assets/fig_loss.png
+M	docs/汇报PPT/assets/fig_macro.png
+M	docs/汇报PPT/assets/fig_subject.png
+M	docs/汇报PPT/slides/06.slide
+M	docs/汇报PPT/slides/07.slide
+M	docs/汇报PPT/slides/08.slide
+M	docs/汇报PPT/slides/09.slide
+M	docs/汇报PPT/slides/11.slide
+M	docs/汇报PPT/slides/12.slide
+M	docs/汇报PPT/slides/13.slide
+M	docs/汇报PPT/slides/14.slide
+M	docs/汇报PPT/汇报PPT.pptx
+A	predictions/Predictions_qwen3.5-0.8b_run-01.json
+M	report/build_report.py
+M	report/content.py
+M	report/content_tail.py
+A	report/patch_speech.py
+M	report/speech.html
+M	report/人工智能实训期末报告（大作业）-已填写.docx
+M	report/期末汇报演讲稿.docx
+M	results/figures/fig1_macro_by_model.png
+M	results/figures/fig2_by_type.png
+M	results/figures/fig4_by_subject.png
+M	results/figures/fig5_loss_reasons.png
+M	results/loss_reasons.csv
+M	results/model_summary.csv
+M	results/stage_subject.csv
+M	results/type_detail.csv
