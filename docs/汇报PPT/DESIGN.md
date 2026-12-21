@@ -45,7 +45,7 @@
 | visual | 纯文字版式 + 主色块（无位图） |
 | density | 字数约 90 / 图片 0 / 留白约 35% |
 | anti_pattern | 禁止居中堆叠成宣传海报；禁止放页脚条与页码 |
-| description | 中文主标 + 英文长标题「Evaluation and In-depth Analysis of LLMs on a 9,996-item K12 Text Benchmark」+ 副标「【任务 1】模型进阶评测以及分析 · 含商用模型加分项」+ 汇报人：张明奇、将欣冉、白浩、马鲲鹏、罗勋 + 云南大学软件学院 + 2026 年 12 月 |
+| description | 中文主标 + 英文长标题「Evaluation and In-depth Analysis of LLMs on a 9,996-item K12 Text Benchmark」+ 副标「【任务 1】模型进阶评测以及分析 · 含商用模型加分项」+ 汇报人：张明奇、蒋欣冉、白浩、马鲲鹏、罗勋 + 云南大学软件学院 + 2026 年 12 月 |
 
 ### P2 目录
 | 字段 | 内容 |

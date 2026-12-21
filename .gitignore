@@ -20,3 +20,6 @@ predictions/_archive/
 # 演示工具缓存
 docs/汇报PPT/.slidep/
 docs/汇报PPT/.cache/
+
+# 最终打包交付目录（与仓库内源文件重复，压缩包单独提交）
+交付物/
