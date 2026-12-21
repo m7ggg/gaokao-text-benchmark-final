@@ -1,0 +1,66 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>04 · 评测结果与深度分析</Text>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>规模不是单调的：27B 稳居第二，Max 反而掉队</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10, paddingTop: 0 }}>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20 }}>
+                <Box style={{ width: 700, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0E3F8C' }}>同平台档位、开源 27B 与商用模型对照（%）</Text>
+                    <Table
+                        style={{ width: '100%', height: 280 }}
+                        defaultTextStyle={{ fontSize: 18, textAlign: 'center', color: '#1A2230' }}
+                        defaultParagraphStyle={{ textAlign: 'center', lineHeight: 1.2 }}
+                        defaultCellStyle={{ border: { left: { width: 1, color: '#D6DCE5' }, right: { width: 1, color: '#D6DCE5' }, top: { width: 1, color: '#D6DCE5' }, bottom: { width: 1, color: '#D6DCE5' } } }}
+                        cells={[
+                            [
+                                { text: '模型', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '单选', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '多选', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '填空', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '宏平均', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '定位', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                            ],
+                            ['Qwen3.5-Flash', '86.26', '33.33', '43.89', '54.50', '轻量 API'],
+                            ['Qwen-Plus', '88.45', '40.14', '47.33', '58.64', '中档 API'],
+                            ['Qwen3.5-27B', '88.35', '42.86', '47.33', '59.51', '开源权重'],
+                            ['Qwen-Max', '84.87', '25.17', '44.06', '51.37', '旗舰 API'],
+                            ['DeepSeek-Chat', '90.88', '46.26', '50.76', '62.63', '商用 API'],
+                        ]}
+                    />
+                    <Text style={{ fontSize: 15, color: '#6B7280' }}>注：Qwen3.5-0.8B 本地部署版仍在跑全量（CPU 推理），暂未进入对比；表中为 5 个完整轮次。</Text>
+                    <Box style={{ flex: 1 }} />
+                    <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 18 }}>
+                        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0E3F8C' }}>成本锚点</Text>
+                        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.4 }}>DeepSeek 全量约 ¥5（0.42 元/千题）｜27B 非思考全量约 2.2 元｜思考模式 3,536 题就烧掉约 17 元</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10 }}>
+                    <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 10, padding: '12px 18px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>开源权重能打到第二</Text>
+                        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45 }}>27B 单选 88.35%、宏平均 59.51%，高于同平台中档 API（58.64%），距 DeepSeek 仅 3.1pp。</Text>
+                    </Box>
+                    <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 18px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>多选是最敏感的刻度</Text>
+                        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45 }}>Flash→Plus→27B 多选 33.33→40.14→42.86%；Max 反而 25.17%，漏选失分 68 题、全表最高。</Text>
+                    </Box>
+                    <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 18px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>“档位更高=更强”不成立</Text>
+                        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45 }}>旗舰 Max 在单选、多选、填空三列全部低于 Plus；选型必须按实测，而不是按价格与档位。</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Box style={{ height: 50, background: '#0E3F8C', borderRadius: 8, padding: '0 24px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ fontSize: 16, color: '#B9CCEA', letterSpacing: 1 }}>加分项边界</Text>
+                <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>商用对比已覆盖 DeepSeek-Chat 与百炼三档（Flash / Plus / Max），GPT、Claude、Gemini 尚未纳入。</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
+        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>12 / 14</Text>
+    </Box>
+</Slide>

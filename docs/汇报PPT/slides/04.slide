@@ -1,0 +1,55 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>02 · 数据集构建与评测方案</Text>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>数据集构建：2,183 道高中语文选填题</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20, paddingTop: 4 }}>
+            <Box style={{ width: 400, display: 'flex', flexDirection: 'column', gap: 16 }}>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 16 }}>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>2,183</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>题目总数（按题干去重）</Text>
+                    </Box>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>223</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>覆盖试卷（均 9.8 题/套）</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 16 }}>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>2,161</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>取自官方 answer_text</Text>
+                    </Box>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>0</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>复检后的缺陷项</Text>
+                    </Box>
+                </Box>
+                <Box style={{ height: 62, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 8, padding: '0 16px', display: 'flex', flexDirection: 'row', alignItems: 'center' }}>
+                    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.4 }}>学科：高中语文　|　题型：四选一　|　证据状态：已核 2,183 / 2,183</Text>
+                </Box>
+            </Box>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 14 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>采集：只收官方答案题</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>以出卷网试卷为线索逐卷解析，只收录站点明确给出官方答案的题目，并逐题保留可直接打开的详情页链接（VIP 的 answer_text 字段）。</Text>
+                </Box>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>清洗：去富文本、去重、规范化</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>题干与选项去除 HTML 标签与占位符、统一空白与标点，按题干去重；答案规范化与评分键校验同步进行，最终得到 223 套试卷、每套平均 9.8 题。</Text>
+                </Box>
+                <Box style={{ flex: 1.25, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>证据链与质检修复</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.5 }}>题号对应表 2,183 行、修改清单 2,183 条、原卷截图 37 张、解析图 320 张；质检检出 2 道选项为公式图片、纯文本化后为空的题（GKYW-01422、01427），回详情页按 MathML 还原补录，复检问题数为 0。</Text>
+                </Box>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
+        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>04 / 14</Text>
+    </Box>
+</Slide>
