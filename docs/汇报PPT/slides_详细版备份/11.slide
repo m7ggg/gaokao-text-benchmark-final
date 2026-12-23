@@ -1,0 +1,53 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>04 · 评测结果与深度分析</Text>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>22 个百分点的学科鸿沟，5–7 个百分点的学段差</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10, paddingTop: 0 }}>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20 }}>
+                <Box style={{ width: 620, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                    <Image src="assets/fig_subject.png" style={{ width: 620, height: 276, objectFit: 'contain', borderRadius: 8 }} />
+                    <Text style={{ fontSize: 15, color: '#6B7280' }}>图 3　分学科准确率对比（%）：Qwen-Max 与 DeepSeek-Chat</Text>
+                    <Box style={{ flex: 1 }} />
+                    <Box style={{ display: 'flex', flexDirection: 'row', gap: 12 }}>
+                        <Box style={{ flex: 1, background: '#F9ECEE', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>
+                            <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#D9534F', lineHeight: 1.1 }}>76.83%</Text>
+                            <Text style={{ fontSize: 15, color: '#4A5568' }}>数学（DeepSeek）</Text>
+                        </Box>
+                        <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>
+                            <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>98.98%</Text>
+                            <Text style={{ fontSize: 15, color: '#4A5568' }}>道德与法治（DeepSeek）</Text>
+                        </Box>
+                        <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>
+                            <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>22.2 pp</Text>
+                            <Text style={{ fontSize: 15, color: '#4A5568' }}>首尾学科差</Text>
+                        </Box>
+                    </Box>
+                </Box>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 12 }}>
+                    <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 18px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                        <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>学段：初中比高中高 5–7 个百分点</Text>
+                        <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>DeepSeek-Chat 92.60% 对 87.13%，Qwen-Plus 90.78% 对 84.21%，Qwen3.5-Flash 88.78% 对 81.74%。</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.4 }}>与“难度随学段上升”的常识一致，但差距并不算大。</Text>
+                    </Box>
+                    <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '14px 18px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                        <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>学科：控制题型后差异依然显著</Text>
+                        <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>只看单选题、在同一题型内比较，数学仍是最低；道法 98.98%、地理 98.54%、历史 97.37%，数学 76.83%。</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.4 }}>说明学科差异是真实能力差异，而非多选、填空比例高造成的假象。</Text>
+                    </Box>
+                </Box>
+            </Box>
+            <Box style={{ height: 58, background: '#0E3F8C', borderRadius: 8, padding: '0 24px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ fontSize: 16, color: '#B9CCEA', letterSpacing: 1 }}>启示</Text>
+                <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>知识型学科可作答疑与自测工具；推理型学科宜作思路提示，不宜直接以其答案判分。</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
+        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>11 / 14</Text>
+    </Box>
+</Slide>

@@ -1,66 +1,36 @@
 <Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
     <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
-    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
-        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>02 · 数据集构建与评测方案</Text>
-            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>统一口径：同一提示词、同一判分，才可比</Text>
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 16 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 17, color: '#1E4FA8', letterSpacing: 1.2 }}>02 · 数据集与判分</Text>
+            <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#0E3F8C' }}>公平比较的三条规矩：题一样、问法一样、判法一样</Text>
         </Box>
         <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
-        <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20, paddingTop: 4 }}>
-            <Box style={{ width: 610, display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>判分规则与失分编码（严格按评测要求实现）</Text>
-                <Table
-                    style={{ width: '100%', height: 420 }}
-                    defaultTextStyle={{ fontSize: 18, textAlign: 'left', color: '#1A2230' }}
-                    defaultParagraphStyle={{ textAlign: 'left', lineHeight: 1.35 }}
-                    defaultCellStyle={{ border: { left: { width: 1, color: '#D6DCE5' }, right: { width: 1, color: '#D6DCE5' }, top: { width: 1, color: '#D6DCE5' }, bottom: { width: 1, color: '#D6DCE5' } } }}
-                    cells={[
-                        [
-                            { text: '题型', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
-                            { text: '有效输出要求', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
-                            { text: '得分规则与 loss_reason', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
-                        ],
-                        [
-                            { text: '单项选择题', textStyle: { bold: true } },
-                            '仅含 1 个合法选项键（A–D）',
-                            '与标准答案相同得 1 分，否则 incorrect',
-                        ],
-                        [
-                            { text: '多项选择题', textStyle: { bold: true }, cellStyle: { background: { color: '#F7F9FC' } } },
-                            { text: '合法选项键数组，不重复', cellStyle: { background: { color: '#F7F9FC' } } },
-                            { text: '集合完全匹配得 1 分；漏选 / 多选 / 两者兼有均 0 分', cellStyle: { background: { color: '#F7F9FC' } } },
-                        ],
-                        [
-                            { text: '填空题', textStyle: { bold: true } },
-                            '字符串数组，长度等于空位数',
-                            'NFKC、去空白、统一括号标点、小写后逐空匹配，全对得 1 分',
-                        ],
-                        [
-                            { text: '异常答卷', textStyle: { bold: true, color: '#D9534F' }, cellStyle: { background: { color: '#F7F9FC' } } },
-                            { text: '无有效输出，prediction 与 score 为 null', cellStyle: { background: { color: '#F7F9FC' } } },
-                            { text: '不计入有效作答，单列异常率与类型', cellStyle: { background: { color: '#F7F9FC' } } },
-                        ],
-                    ]}
-                />
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 14 }}>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 16 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 25, fontWeight: 'bold', color: '#0E3F8C' }}>1. 题一样：盲测</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>9,996 道题固定不变。每题只给题干和选项，不告诉模型学科、难度，也不给答案提示。</Text>
+                </Box>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 25, fontWeight: 'bold', color: '#0E3F8C' }}>2. 问法一样：同一提示词</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>所有模型用同一段提示词，只让它回一个 JSON（prediction 字段里写选项字母）；统一关掉「思考」模式，不解释。</Text>
+                </Box>
             </Box>
-            <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10 }}>
-                <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 10, padding: '12px 16px', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>提示词 mt5-blind-v1</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>只输出合法 JSON 对象；三种题型共用同一模板与“直接作答”指令，不追加学科或难度提示；单选单键、多选按键排序、填空按空位数给数组。</Text>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 16 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 25, fontWeight: 'bold', color: '#0E3F8C' }}>3. 判法一样：三种题型</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>单选：选对得分。多选：和标准答案完全一样才得分（漏选、多选都算错）。填空：统一空格、大小写、括号写法后逐空比对。</Text>
                 </Box>
-                <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 10, padding: '12px 16px', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>解码与调用配置</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>temperature=0 贪心解码、max_tokens=96、stream=false；云端模型统一关闭思考模式；并发 8–48 路、逐题落盘、失败自动重试。</Text>
-                </Box>
-                <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 10, padding: '12px 16px', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>主指标与辅助指标</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>主指标题型宏平均 =（单选 + 多选 + 填空）/ 3；辅助指标为总体准确率与有效覆盖率；每份 Predictions 文件带 summary 与逐题记录。</Text>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 25, fontWeight: 'bold', color: '#D9534F' }}>4. 异常单列：不算对，也不算错</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>格式不对、答非所问的记为「异常」，不进入正确率计算；单独公布异常率和覆盖率，成绩要和覆盖率一起看。</Text>
                 </Box>
             </Box>
         </Box>
-    </Box>
-    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
-        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
-        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>05 / 14</Text>
+        <Box style={{ height: 62, background: '#0E3F8C', borderRadius: 10, padding: '0 24px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+            <Text style={{ fontSize: 18, color: '#B9CCEA', letterSpacing: 1 }}>排名规则</Text>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.35 }}>主指标「宏平均」=（单选 + 多选 + 填空）÷ 3；另报总分和覆盖率作参考。</Text>
+        </Box>
     </Box>
 </Slide>

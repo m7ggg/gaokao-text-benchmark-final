@@ -1,0 +1,51 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>01 · 选题与分析框架</Text>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>为什么评测：一个 95.9% 是单选的基准</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 16, paddingTop: 4 }}>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>基准的题型结构</Text>
+                    <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>9,996 题中单选 9,587 题（95.9%）、多选 147 题、填空 262 题；覆盖 8 个学科与初高中两学段，单选一边倒的配比让总体准确率几乎由单选决定。</Text>
+                    <Box style={{ flex: 1 }} />
+                    <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#D9534F', lineHeight: 1.05 }}>95.9%</Text>
+                    <Text style={{ fontSize: 16, color: '#4A5568' }}>单选题占全部题目的比例</Text>
+                </Box>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>【任务 1】的要求</Text>
+                    <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>完成 Qwen3.5 从 0.8B 到 27B 的完整梯度评测；自选至少 5 个 ≥7B 的开源模型做本地部署与评测；可选商用闭源模型评测；深度数据分析是核心考核点。</Text>
+                    <Box style={{ flex: 1 }} />
+                    <Box style={{ display: 'flex', flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
+                        <Box style={{ padding: '4px 12px', background: '#E8EFF8', borderRadius: 12 }}>
+                            <Text style={{ fontSize: 16, color: '#1E4FA8' }}>梯度评测</Text>
+                        </Box>
+                        <Box style={{ padding: '4px 12px', background: '#E8EFF8', borderRadius: 12 }}>
+                            <Text style={{ fontSize: 16, color: '#1E4FA8' }}>本地部署</Text>
+                        </Box>
+                        <Box style={{ padding: '4px 12px', background: '#E8EFF8', borderRadius: 12 }}>
+                            <Text style={{ fontSize: 16, color: '#1E4FA8' }}>深度分析</Text>
+                        </Box>
+                    </Box>
+                </Box>
+                <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 10, padding: 20, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>本组的取舍</Text>
+                    <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.5 }}>本机为 32 线程 CPU、15.6 GB 内存、8 GB 显存的 RTX 4060。我们先冻结提示词、解码与判分口径，保证已有模型评测完整、可逐题复核，再按算力扩展模型清单。</Text>
+                    <Box style={{ flex: 1 }} />
+                    <Text style={{ fontSize: 16, color: '#4A5568' }}>口径统一优先于拉长模型清单</Text>
+                </Box>
+            </Box>
+            <Box style={{ height: 68, background: '#0E3F8C', borderRadius: 8, padding: '0 24px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ fontSize: 16, color: '#B9CCEA', letterSpacing: 1 }}>结论</Text>
+                <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>只报总体准确率，三个模型差 4.8 个百分点；改报题型宏平均，差距扩大到 8.1 个百分点——先定刻度，再谈比较。</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: "#6B7280" }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
+        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>03 / 14</Text>
+    </Box>
+</Slide>

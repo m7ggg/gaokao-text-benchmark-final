@@ -1,0 +1,55 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+    <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>04 · 评测结果与深度分析</Text>
+            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>填空 50%：一半是不会，一半是判错</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10, paddingTop: 0 }}>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20 }}>
+                <Box style={{ width: 396, display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 16, color: '#4A5568' }}>229 道单空数学题中，评分键存疑的题目</Text>
+                    <Text style={{ fontSize: 92, fontWeight: 'bold', color: '#D9534F', lineHeight: 1.05 }}>24.0%</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>55 / 229 道题的评分键命中可疑模式；模型即使答对等价形式也无法匹配。</Text>
+                    <Box style={{ flex: 1 }} />
+                    <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '12px 16px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>纯数字串（分式横线丢失）34 道</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>LaTeX 残留 7 道　|　区间型 6 道</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>负号数字串 4 道　|　零宽字符 4 道</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10 }}>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>逐题回看：评分键丢结构、等价写法未覆盖</Text>
+                    <Table
+                        style={{ width: '100%', height: 320 }}
+                        defaultTextStyle={{ fontSize: 18, textAlign: 'left', color: '#1A2230' }}
+                        defaultParagraphStyle={{ textAlign: 'left', lineHeight: 1.3 }}
+                        defaultCellStyle={{ border: { left: { width: 1, color: '#D6DCE5' }, right: { width: 1, color: '#D6DCE5' }, top: { width: 1, color: '#D6DCE5' }, bottom: { width: 1, color: '#D6DCE5' } } }}
+                        cells={[
+                            [
+                                { text: '评分键', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '模型答案', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                                { text: '实际情况', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0E3F8C' } } },
+                            ],
+                            ['13', '-1/3', '原题答案为 1/3，分数线丢失'],
+                            ['28π3', '28π/3', '正三棱柱外接球表面积为 28π/3'],
+                            ['[34,1)', '(-∞, -1)', '原为 [3/4, 1)，分式被压平'],
+                            ['√(2)', '√2', '等价写法，冗余括号未规范化'],
+                            ['_an=2n-1', 'aₙ=2n-1', '同一数列通项的下标写法差异'],
+                        ]}
+                    />
+                    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.45 }}>另两类误差：多空题要求“全部空都对才得分”（10 空英语语法填空 29.6%–66.7%，各空可接受写法只收录一种）；单空填空的 27%–29% 错题落在上述评键可疑区间。</Text>
+                </Box>
+            </Box>
+            <Box style={{ height: 62, background: '#0E3F8C', borderRadius: 8, padding: '0 24px', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+                <Text style={{ fontSize: 16, color: '#B9CCEA', letterSpacing: 1 }}>估计</Text>
+                <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>保守估计：填空得分率被低估 3–4 个百分点、题型宏平均被低估 1–1.5 个百分点；正式成绩不改口径，仅作误差评估。</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
+        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>10 / 14</Text>
+    </Box>
+</Slide>

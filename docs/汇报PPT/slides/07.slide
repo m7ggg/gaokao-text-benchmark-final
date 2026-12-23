@@ -1,62 +1,54 @@
 <Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
     <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
-    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
-        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>03 · 系统实现与本地部署</Text>
-            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>本地部署 0.8B：三个坑与三条工程纪律</Text>
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 16 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 17, color: '#1E4FA8', letterSpacing: 1.2 }}>03 · 系统与本地部署</Text>
+            <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#0E3F8C' }}>在自家电脑上跑 0.8B：踩了 3 个坑</Text>
         </Box>
         <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
-        <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20, paddingTop: 0 }}>
-            <Box style={{ width: 690, display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 22 }}>
+            <Box style={{ flex: 1.5, display: 'flex', flexDirection: 'column', gap: 14 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '12px 20px', display: 'flex', flexDirection: 'column', gap: 4 }}>
                     <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 10 }}>
                         <Box style={{ padding: '2px 10px', background: '#E8EFF8', borderRadius: 10 }}>
-                            <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>坑一</Text>
+                            <Text style={{ fontSize: 16, color: '#1E4FA8', fontWeight: 'bold' }}>坑一</Text>
                         </Box>
-                        <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0E3F8C' }}>批量生成结果错乱：右填充</Text>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>批量答题结果会串位</Text>
                     </Box>
-                    <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.4 }}>transformers 默认右填充，批量生成会串位；改左填充并指定 pad_token 后与单条一致。</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.4 }}>模型默认把填充放在右边，几条一起答会错位；改成「左填充」后，批量结果和单题一致。</Text>
                 </Box>
-                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '12px 20px', display: 'flex', flexDirection: 'column', gap: 4 }}>
                     <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 10 }}>
                         <Box style={{ padding: '2px 10px', background: '#E8EFF8', borderRadius: 10 }}>
-                            <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>坑二</Text>
+                            <Text style={{ fontSize: 16, color: '#1E4FA8', fontWeight: 'bold' }}>坑二</Text>
                         </Box>
-                        <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0E3F8C' }}>CPU 上吞吐偏低：算子回退</Text>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>CPU 很慢</Text>
                     </Box>
-                    <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.4 }}>线性注意力在 CPU 回退，固定 batch=8、30 线程、float32 后约 0.16 题/秒；全量 9,996 题跑了约 17 小时（多次断点续跑）。</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.4 }}>固定批大小 8、30 线程后，还能跑到每秒 0.16 题；全部 9,996 题一共跑了约 17 小时，中途断了就续跑。</Text>
                 </Box>
-                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 16px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '12px 20px', display: 'flex', flexDirection: 'column', gap: 4 }}>
                     <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 10 }}>
                         <Box style={{ padding: '2px 10px', background: '#E8EFF8', borderRadius: 10 }}>
-                            <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>坑三</Text>
+                            <Text style={{ fontSize: 16, color: '#1E4FA8', fontWeight: 'bold' }}>坑三</Text>
                         </Box>
-                        <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0E3F8C' }}>聊天模板默认开启思考模式</Text>
+                        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E3F8C' }}>模型默认先「思考」一大段</Text>
                     </Box>
-                    <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.4 }}>不关思考时单题先产出上千推理 token，不符合盲答口径且成本高一个量级；关闭后约 5 token。</Text>
+                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.4 }}>不关掉思考时，每题要先写上千字推理，既不符合盲答，也贵得多；关掉后只输出答案，约 5 个词。</Text>
                 </Box>
             </Box>
-            <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 10, padding: '12px 18px', display: 'flex', flexDirection: 'column', gap: 8 }}>
-                <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>三条工程纪律</Text>
-                <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.42 }}><span style={{ fontWeight: 'bold' }}>1. 口径冻结。</span>思考模式下的历史结果归档、不参与比较；提示词、解码、判分三件套的版本随结果记录。</Text>
-                <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.42 }}><span style={{ fontWeight: 'bold' }}>2. 逐题落盘、可续跑。</span>27B 在 1,681 题处被欠费拒绝，Qwen-Max 在 3,674 题处中断，充值后各一条命令续跑完成，未丢数据。</Text>
-                <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.42 }}><span style={{ fontWeight: 'bold' }}>3. 并发留余量。</span>429 与超时单独记为平台失败，不混进模型错误率，否则能力与基础设施就再也分不开。</Text>
+            <Box style={{ flex: 1, background: '#E8EFF8', border: '1px solid #C9D8EE', borderRadius: 12, padding: '18px 22px', display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>跑出来的结果（仅作部署验证）</Text>
+                <Box style={{ display: 'flex', flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+                    <Text style={{ fontSize: 54, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.0 }}>26.31</Text>
+                    <Text style={{ fontSize: 19, color: '#4A5568', paddingBottom: 6 }}>宏平均（分）</Text>
+                </Box>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.5 }}>覆盖率 95.67%：433 道题格式不合规或没答完，记为异常，不判分。</Text>
+                <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.5 }}>权重只有 1.75 GB，8G 显存 / CPU 都能跑。</Text>
                 <Box style={{ flex: 1 }} />
-                <Box style={{ display: 'flex', flexDirection: 'row', gap: 12 }}>
-                    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>
-                        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>1.75 GB</Text>
-                        <Text style={{ fontSize: 15, color: '#4A5568' }}>0.8B 权重体积</Text>
-                    </Box>
-                    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 8, padding: '8px 12px', display: 'flex', flexDirection: 'column', gap: 2 }}>
-                        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', lineHeight: 1.1 }}>0.16</Text>
-                        <Text style={{ fontSize: 15, color: '#4A5568' }}>题/秒 · 本机 CPU 实测</Text>
-                    </Box>
+                <Box style={{ background: '#FFFFFF', borderRadius: 8, padding: '10px 14px' }}>
+                    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.45 }}>结论：本地能跑通，但小模型又慢又不稳定，不和云端模型比高低。</Text>
                 </Box>
             </Box>
         </Box>
-    </Box>
-    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
-        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
-        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>07 / 14</Text>
     </Box>
 </Slide>

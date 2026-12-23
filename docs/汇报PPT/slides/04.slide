@@ -1,55 +1,55 @@
 <Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', position: 'relative', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
     <Box style={{ position: 'absolute', left: 0, top: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
-    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 14 }}>
-        <Box style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <Text style={{ fontSize: 16, color: '#1E4FA8', letterSpacing: 1.2 }}>02 · 数据集构建与评测方案</Text>
-            <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8' }}>数据集构建：2,999 道高考数学选填题</Text>
+    <Box style={{ display: 'flex', flexDirection: 'column', height: '100%', gap: 16 }}>
+        <Box style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 17, color: '#1E4FA8', letterSpacing: 1.2 }}>02 · 数据集与判分</Text>
+            <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#0E3F8C' }}>我们自己建的数据集：2,999 道高考数学选填题</Text>
         </Box>
         <Box style={{ width: '100%', height: 1, background: '#D6DCE5' }} />
-        <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 20, paddingTop: 4 }}>
-            <Box style={{ width: 400, display: 'flex', flexDirection: 'column', gap: 16 }}>
-                <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 16 }}>
-                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
-                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>2,999</Text>
-                        <Text style={{ fontSize: 18, color: '#4A5568' }}>题目总数（按题干去重）</Text>
+        <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 24 }}>
+            <Box style={{ width: 410, display: 'flex', flexDirection: 'column', gap: 14 }}>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 14 }}>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 12, padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>2,999</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>道题（按题干去重）</Text>
                     </Box>
-                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
-                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>659</Text>
-                        <Text style={{ fontSize: 18, color: '#4A5568' }}>覆盖试卷（2010–2026）</Text>
-                    </Box>
-                </Box>
-                <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 16 }}>
-                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
-                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>1,941</Text>
-                        <Text style={{ fontSize: 18, color: '#4A5568' }}>官方答案（逐题链接可查）</Text>
-                    </Box>
-                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
-                        <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>0</Text>
-                        <Text style={{ fontSize: 18, color: '#4A5568' }}>图片题（全部真实题）</Text>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 12, padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>659</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>套试卷（2010–2026）</Text>
                     </Box>
                 </Box>
-                <Box style={{ height: 80, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 8, padding: '0 16px', display: 'flex', flexDirection: 'row', alignItems: 'center' }}>
-                    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.45 }}>学科：高中数学　|　题型：单选 1,799 / 多选 600 / 填空 600　|　来源：出卷网 + GAOKAO-Bench</Text>
+                <Box style={{ flex: 1, display: 'flex', flexDirection: 'row', gap: 14 }}>
+                    <Box style={{ flex: 1, background: '#E8EFF8', borderRadius: 12, padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.05 }}>1,941</Text>
+                        <Text style={{ fontSize: 18, color: '#4A5568' }}>道有官方答案</Text>
+                    </Box>
+                    <Box style={{ flex: 1, background: '#FDF3E7', border: '1px solid #E8C99B', borderRadius: 12, padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+                        <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#A86A1B', lineHeight: 1.05 }}>1,058</Text>
+                        <Text style={{ fontSize: 18, color: '#7A5A2E' }}>道答案待核</Text>
+                    </Box>
+                </Box>
+                <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '10px 14px' }}>
+                    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>单选 1,799 · 多选 600 · 填空 600</Text>
+                    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>来源：出卷网 + GAOKAO-Bench 真题</Text>
                 </Box>
             </Box>
-            <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 14 }}>
-                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>采集：真实原卷题，逐题留链接</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>以出卷网试卷为线索逐卷解析，并纳入 GAOKAO-Bench 高考真题；覆盖 2010–2026 年 659 套试卷，每题保留原卷链接与原卷题号，图片题一律剔除。</Text>
+            <Box style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 12 }}>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>怎么来的：真实原卷，逐题留链接</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.45 }}>都是真实高考真题和各省市模拟题，每题保留原卷链接和原卷题号；带图的题一律不要。</Text>
                 </Box>
-                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>清洗：LaTeX 转试卷写法、去重、统一字段</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>LaTeX 命令统一转为 (a)/(b)、√x、≤、x² 等常规符号；清洗 88 道答案尾部残留，补齐 8 道截断答案，剔除 1 道残缺题（GKS-01915）。</Text>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>怎么清洗：公式统一成试卷写法</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.45 }}>根号、分数、小于等于、平方统一写法；修好 88 道答案尾部多余字符、8 道被截断的答案，删掉 1 道题干不全的题。</Text>
                 </Box>
-                <Box style={{ flex: 1.25, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: '16px 20px', display: 'flex', flexDirection: 'column', gap: 6 }}>
-                    <Text style={{ fontSize: 23, fontWeight: 'bold', color: '#0E3F8C' }}>答案溯源与质检</Text>
-                    <Text style={{ fontSize: 20, color: '#1A2230', lineHeight: 1.45 }}>1,941 道答案取自官方（出卷网 answer_text 1,582 + GAOKAO-Bench 359）；1,058 道由大模型补全并标记待核、单列清单；题号对应表 2,999 行、修改清单 2,999 条、答案页截图 32 张。</Text>
+                <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 12, padding: '14px 22px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0E3F8C' }}>答案怎么说清来源</Text>
+                    <Text style={{ fontSize: 21, color: '#1A2230', lineHeight: 1.45 }}>能查到官方出处的写官方；查不到的由大模型补全，明确标「待核」、单独列清单，不冒充官方答案。</Text>
+                </Box>
+                <Box style={{ background: '#E8EFF8', borderRadius: 10, padding: '8px 16px' }}>
+                    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>配套：题号对应表 2,999 行 · 修改清单 2,999 条 · 答案页截图 32 张，任取一题都能回原卷核对。</Text>
                 </Box>
             </Box>
         </Box>
-    </Box>
-    <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 33, display: 'flex', flexDirection: 'row', justifyContent: 'space-between' }}>
-        <Text style={{ fontSize: 14, color: '#6B7280' }}>云南大学软件学院 · 人工智能实训（中级）｜K12 文字题库大模型评测与深度分析</Text>
-        <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>04 / 14</Text>
     </Box>
 </Slide>
