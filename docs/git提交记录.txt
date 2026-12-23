@@ -1,6 +1,6 @@
 Git 提交记录（按人员）
 仓库：https://github.com/m7ggg/gaokao-text-benchmark-final
-导出时间：2026-12-21 16:56
+导出时间：2026-12-23 21:25
 
 commit f6ff279
 作者: Final Project Team <m7ggg@users.noreply.github.com>
@@ -239,3 +239,64 @@ M	results/loss_reasons.csv
 M	results/model_summary.csv
 M	results/stage_subject.csv
 M	results/type_detail.csv
+
+commit 26e3553
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-21 16:56
+主题: docs(git): 同步更新按人员提交记录
+
+M	docs/git提交记录.txt
+
+commit 08ebd55
+作者: 罗勋 <z81674971@qq.com>
+日期: 2026-12-23 21:25
+主题: docs: 简化汇报PPT与演讲稿，新增PPT逐页详解文档
+
+A	docs/汇报PPT/screenshots/01.png
+A	docs/汇报PPT/screenshots/02.png
+A	docs/汇报PPT/screenshots/03.png
+A	docs/汇报PPT/screenshots/04.png
+A	docs/汇报PPT/screenshots/05.png
+A	docs/汇报PPT/screenshots/06.png
+A	docs/汇报PPT/screenshots/07.png
+A	docs/汇报PPT/screenshots/08.png
+A	docs/汇报PPT/screenshots/09.png
+A	docs/汇报PPT/screenshots/10.png
+A	docs/汇报PPT/screenshots/11.png
+A	docs/汇报PPT/screenshots/12.png
+A	docs/汇报PPT/screenshots/13.png
+A	docs/汇报PPT/screenshots/14.png
+M	docs/汇报PPT/slides/01.slide
+M	docs/汇报PPT/slides/02.slide
+M	docs/汇报PPT/slides/03.slide
+M	docs/汇报PPT/slides/04.slide
+M	docs/汇报PPT/slides/05.slide
+M	docs/汇报PPT/slides/06.slide
+M	docs/汇报PPT/slides/07.slide
+M	docs/汇报PPT/slides/08.slide
+M	docs/汇报PPT/slides/09.slide
+M	docs/汇报PPT/slides/10.slide
+M	docs/汇报PPT/slides/11.slide
+M	docs/汇报PPT/slides/12.slide
+M	docs/汇报PPT/slides/13.slide
+M	docs/汇报PPT/slides/14.slide
+A	docs/汇报PPT/slides_详细版备份/01.slide
+A	docs/汇报PPT/slides_详细版备份/02.slide
+A	docs/汇报PPT/slides_详细版备份/03.slide
+A	docs/汇报PPT/slides_详细版备份/04.slide
+A	docs/汇报PPT/slides_详细版备份/05.slide
+A	docs/汇报PPT/slides_详细版备份/06.slide
+A	docs/汇报PPT/slides_详细版备份/07.slide
+A	docs/汇报PPT/slides_详细版备份/08.slide
+A	docs/汇报PPT/slides_详细版备份/09.slide
+A	docs/汇报PPT/slides_详细版备份/10.slide
+A	docs/汇报PPT/slides_详细版备份/11.slide
+A	docs/汇报PPT/slides_详细版备份/12.slide
+A	docs/汇报PPT/slides_详细版备份/13.slide
+A	docs/汇报PPT/slides_详细版备份/14.slide
+M	docs/汇报PPT/汇报PPT.pptx
+A	docs/汇报PPT/汇报PPT_详细版备份.pptx
+A	report/build_ppt_guide.py
+A	report/build_speech.py
+M	report/期末汇报演讲稿.docx
+A	report/汇报PPT逐页详解.docx
